@@ -15,5 +15,11 @@ Cuando se pide ver una lista de los juegos, estos van a estar organisados por or
 ## Login
 <img width="1919" height="906" alt="image" src="https://github.com/user-attachments/assets/072cf01c-44f4-42fe-9dc8-7840120ef191" />
 
+## Dashboard del arbitro
+<img width="1919" height="908" alt="image" src="https://github.com/user-attachments/assets/b4608c10-f861-49df-9a81-7196ff393dc1" />
+
+## Dashboard del administrador 
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/90a318ef-210b-43da-b031-d4f3ab1fa8f9" />
+
 
 

@@ -11,7 +11,7 @@ En nuestra solución se manejan dos tipos de cuentas, las cuales son:
 
 * Administradores: Cuenta del administrador de la aplicación, diseñada para realizar las operaciones CRUD de cada una de las entidades (Arbitro, Torneo, Juego, Liquidación, Calendario)
 
-Para esta aplicación hemos diseñado un sistema con 5 entidades referee, games, tournament, User y liquidation. Cada una cumple con diferentes funciones, tales como:
+Para esta aplicación hemos diseñado un sistema con 5 entidades referee, games, refereeRequest, tournament, User y liquidation. Cada una cumple con diferentes funciones, tales como:
 
 * Referee: Responsable de albergar los datos y operaciones CRUD de las cuentas de árbitro, por medio de esta entidad es con que se hacen las liquidaciones. Su principal objetivo es ser asignadas a juegos y torneos.
 
@@ -22,6 +22,8 @@ Para esta aplicación hemos diseñado un sistema con 5 entidades referee, games,
 * Tournamente: Simula el comportamiento de un torneo de basquetbol, en el cual se almacenan varios partidos, a su vez esta entidad realizas sus respectivas operaciones CRUD.
 
 * Liquidation: Realiza las operaciones de generación de pagos para los árbitros.
+
+* RefereeRequest: Encargada de guardar las asignaciones de cada uno de los referees con sus partidos a arbitrar para de esta manera poder ser mostrados dentro de las vistas
 
 Nuestro sistema está diseñado para cumplir un total de 8 funciones, cuatro requeridas por el cliente y otras cuatro adicionales, las funciones son:
 
@@ -48,7 +50,7 @@ Nuestro sistema está diseñado para cumplir un total de 8 funciones, cuatro req
 <img width="894" height="792" alt="image" src="https://github.com/user-attachments/assets/5bb583f8-9a03-4b06-99db-9e1f970c7286" />
 
 ## Diagrama de clases
-<img width="1236" height="786" alt="image" src="https://github.com/user-attachments/assets/d79446ba-53f3-4cae-9c1c-885636f301cf" />
+<img width="1152" height="776" alt="image" src="https://github.com/user-attachments/assets/959c0526-bd0f-432c-9a14-30efc6dd3e4f" />
 
 Para poder visualizar mejor cada diagrama recomendamos verlos desde el este link
 https://drive.google.com/file/d/1GM7cm5pbexVQ2s05m3Y79GTOGZ3QOeqa/view?usp=sharing
